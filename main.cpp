@@ -30,16 +30,37 @@ void swap_values() {
     (void)b;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int golden_spruce();
-extern "C" void serene_compass();
-extern "C" void swift_thicket();
+extern "C" void serene_delta();
+extern "C" void cedar_marble();
+extern "C" void clever_compass();
+extern "C" void lucid_beacon();
 
 int main() {
     sum_evens();
     sum_pair();
     double_value();
     swap_values();
-    serene_compass();
-    swift_thicket();
+    divisor_count();
+    shift_right();
+    serene_delta();
+    cedar_marble();
+    clever_compass();
+    lucid_beacon();
     return golden_spruce();
 }
