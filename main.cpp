@@ -45,11 +45,30 @@ void shift_right() {
     (void)shifted;
 }
 
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int golden_spruce();
-extern "C" void serene_delta();
-extern "C" void cedar_marble();
-extern "C" void clever_compass();
-extern "C" void lucid_beacon();
+extern "C" void frost_canyon();
+extern "C" void bright_orbit();
 
 int main() {
     sum_evens();
@@ -58,9 +77,9 @@ int main() {
     swap_values();
     divisor_count();
     shift_right();
-    serene_delta();
-    cedar_marble();
-    clever_compass();
-    lucid_beacon();
+    sort_small();
+    average_values();
+    frost_canyon();
+    bright_orbit();
     return golden_spruce();
 }
